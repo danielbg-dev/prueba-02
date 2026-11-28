@@ -1,0 +1,17 @@
+{
+    "name": "danielbg/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Danielbg\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Daniel Barajas Gonzalez",
+            "email": "ldanielbg@comunidad.unam.mx"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
